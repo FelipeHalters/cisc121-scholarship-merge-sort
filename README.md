@@ -205,7 +205,6 @@ Render settings: build command `pip install -r requirements.txt`, start command 
  
 **Author:** Felipe Halters
  
-**AI use:** I used Claude (Anthropic) at Level 4 on the AI Assessment Scale. I chose the problem and Merge Sort, went with the 50/30/20 scoring rule Claude suggested after looking it over, and asked for a simpler version of the app. Claude wrote `app.py` and `test_app.py`, made the screenshots and GIF from a test run, and drafted this README. I set up the GitHub repo, deployed the app on Render, and ran the manual tests on the live app myself.
+**AI use:** I used Claude (Anthropic) at Level 4 on the AI Assessment Scale. I chose the problem and Merge Sort, went with the 50/30/20 scoring rule. Claude wrote `app.py` and `test_app.py` I read over and made edits myself, I then made the screenshots from a test run, and drafted this README. I set up the GitHub repo, deployed the app on Render, and ran the manual tests on the live app myself.
  
 **Sources:** [Gradio docs](https://www.gradio.app/docs), [Render docs](https://render.com/docs), and the CISC 121 course notes and project guidelines.
- 
